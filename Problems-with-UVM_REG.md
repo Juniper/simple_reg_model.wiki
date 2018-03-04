@@ -12,7 +12,8 @@ All the registers and fields are registered with the factory. Registering with t
    
 On create, it would at least do one look up into the associative array to find the proxy object. This slows down the load time of the simulation as a huge number of registers and fields are registered with the factory.
 
-Since registers are generated from XML specification there is no need to override them. 
+Since registers are generated from XML specification there is no need to override them. Factory registration is only required for constraint classes when implementing constraint randomization. But by mixing the storage and randomization in the same model, prevents this optimization.   
+
 ## 3. Confusing API
 UVM_REG stores at least 3 values for each field. It has a confusing access API of using "Mirror", "Update" and "Predict" instead of a more natural "read" and "write" API.
 
