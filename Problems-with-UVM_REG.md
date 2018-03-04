@@ -17,5 +17,5 @@ UVM_REG stores at least 3 values for each field. It has a confusing access API o
 ## 4. Backdoor Access
 UVM_REG implements backdoor by storing the hdl_path as a string inside the register model. However, when we have embedded memories, that are tiled and with ECC bits, creating an hdl string for backdoor is not possible. Moreover, there are various types of memory models used like behavioral, vendor etc and so one needs a clean way to encapsulate this logic.
 
-## 5. Legacy API
+## 5. Lock/Unlock API
 Locking a register model causes the model to check the address map for overlapping access. This is redundant since the register model is auto-generated and so slows down the runtime unnecessarily.
