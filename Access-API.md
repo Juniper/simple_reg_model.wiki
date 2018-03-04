@@ -1,0 +1,1 @@
+Access API is simple. There is only a single value stored for each field.
